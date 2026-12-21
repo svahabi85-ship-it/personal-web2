@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#E91E8C">
+<title>مدرسه غیرانتفاعی نواندیشان | آینده را ما از امروز می‌سازیم</title>
+<meta name="description" content="مدرسه دخترانه غیرانتفاعی نواندیشان در قائمشهر؛ پیش‌دبستانی و ابتدایی با کلاس‌های ۱۵ تا ۲۰ نفره و کادر مجرب.">
+<meta property="og:title" content="مدرسه نواندیشان قائمشهر">
+<meta property="og:description" content="آینده را ما از امروز می‌سازیم">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"School","name":"مدرسه نواندیشان","alternateName":"Noandishan","foundingDate":"1399","telephone":"+989363659372","address":{"@type":"PostalAddress","addressLocality":"قائمشهر","addressRegion":"مازندران","addressCountry":"IR"},"sameAs":["https://instagram.com/dabestan.noandishan"]}
+</script>
+<style>
+:root{
+  --pri:#E91E8C;--pri-d:#B8125F;--sec:#7B2D8E;--acc:#F5A623;--bg:#FDF0F7;--tx:#2B1B3A;--mu:#5d4a6b;--wh:#fff;
+  --fa:'Vazirmatn',system-ui,sans-serif;--en:'Montserrat',sans-serif;--bot:64px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--tx);font:400 1rem/1.85 var(--fa);padding-bottom:calc(var(--bot) + env(safe-area-inset-bottom));-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block;object-fit:cover;background:linear-gradient(135deg,#f6c6e0,#d9b4e6)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--sec);outline-offset:2px}
+.skip{position:absolute;top:-60px;right:1rem;background:var(--sec);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{top:.5rem}
+.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(3.5rem,9vw,6.5rem) 0}
+h1,h2,h3{line-height:1.4;font-weight:800}
+h2{font-size:clamp(1.6rem,5vw,2.5rem);margin-bottom:.5rem}
+.lead{color:var(--mu);max-width:62ch;margin-bottom:2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.6rem;border-radius:99px;font-weight:700;border:2px solid var(--pri-d);color:var(--pri-d);transition:transform .25s,box-shadow .25s,background .25s,color .25s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(184,18,95,.28)}
+.btn:active{transform:scale(.97)}
+.btn.p{background:var(--pri-d);color:#fff}
+.btn.w{border-color:#fff;color:#fff}
+.btn.w:hover{background:#fff;color:var(--sec)}
+.rp{position:absolute;border-radius:50%;background:rgba(255,255,255,.5);transform:scale(0);animation:rp .6s ease-out;pointer-events:none}
+@keyframes rp{to{transform:scale(4);opacity:0}}
+#prog{position:fixed;top:0;right:0;height:3px;width:0;background:var(--acc);z-index:80}
+
+/* nav */
+header{position:fixed;top:0;inset-inline:0;z-index:70;transition:background .3s,box-shadow .3s}
+header.s{background:rgba(255,255,255,.72);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);box-shadow:0 2px 20px rgba(123,45,142,.12)}
+.nav{height:68px;display:flex;align-items:center;gap:.6rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:#fff;transition:color .3s}
+header.s .logo{color:var(--sec)}
+.logo svg{width:38px;height:38px}
+.links{display:none;margin-inline-start:auto;gap:1.6rem;font-weight:500}
+.links a{position:relative;padding:.4rem 0;color:var(--tx)}
+.links a::after{content:"";position:absolute;bottom:0;right:0;height:2px;width:0;background:var(--pri);transition:width .3s}
+.links a:hover::after{width:100%}
+.nav .btn{display:none;min-height:44px}
+.bg{width:48px;height:48px;margin-inline-start:auto;display:grid;place-content:center;gap:5px;order:-1}
+.bg span{display:block;width:24px;height:2.5px;background:#fff;border-radius:2px;transition:transform .35s,opacity .25s,background .3s}
+header.s .bg span,header.o .bg span{background:var(--sec)}
+.bg[aria-expanded=true] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.bg[aria-expanded=true] span:nth-child(2){opacity:0}
+.bg[aria-expanded=true] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.dr{position:fixed;inset:0;z-index:60;background:rgba(253,240,247,.94);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);padding:90px 1.5rem 2rem;display:flex;flex-direction:column;transform:translateX(100%);visibility:hidden;transition:transform .4s ease,visibility .4s}
+.dr.open{transform:none;visibility:visible}
+.dr a.l{font-size:1.4rem;font-weight:700;min-height:56px;display:flex;align-items:center;border-bottom:1px solid rgba(123,45,142,.15)}
+.dr .so{margin-top:auto;display:flex;gap:1rem}
+
+/* hero */
+.hero{min-height:100svh;position:relative;display:flex;align-items:center;padding:110px 0 80px;overflow:hidden;color:#fff;background:linear-gradient(135deg,var(--sec),var(--pri-d))}
+.hero .bgi{position:absolute;inset:-8% 0;background:url(https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1400&q=70) center/cover;opacity:.28;will-change:transform}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,rgba(123,45,142,.85),rgba(184,18,95,.7));z-index:1}
+.hero .wrap{position:relative;z-index:2}
+.shape{position:absolute;border-radius:50%;background:rgba(245,166,35,.25);animation:fl 6s ease-in-out infinite;z-index:1}
+@keyframes fl{50%{transform:translateY(-14px)}}
+.hero .fade{opacity:0;transform:translateY(24px);animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(10px);padding:.2rem 1rem;border-radius:99px;font-size:.9rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(2.4rem,9vw,4.8rem);line-height:1.25;margin-bottom:.8rem}
+.hero p{max-width:50ch;margin-bottom:1.8rem;font-size:1.08rem}
+.hb{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero .btn.p{background:var(--acc);border-color:var(--acc);color:#2B1B3A}
+.badges{display:flex;gap:.7rem;margin-top:2rem;flex-wrap:wrap}
+.badges div{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:16px;padding:.5rem 1rem;font-size:.9rem}
+.badges b{color:var(--acc)}
+
+/* stats */
+.stats{background:var(--tx);color:#fff;padding:3rem 0}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;text-align:center}
+.sg b{display:block;font:800 clamp(2rem,7vw,3rem)/1.2 var(--en);color:var(--acc)}
+.sg span{font-size:.92rem}
+
+/* cards */
+.g{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:#fff;border-radius:20px;padding:1.5rem;box-shadow:0 4px 18px rgba(123,45,142,.08);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(123,45,142,.16)}
+.card h3{font-size:1.2rem;margin-bottom:.3rem}
+.card p,.card li{color:var(--mu);font-size:.95rem}
+.card ul{padding-right:1.1rem}
+.ic{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,var(--pri),var(--sec));display:grid;place-items:center;margin-bottom:1rem}
+.ic svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.two{display:grid;gap:2rem}
+.two>img{width:100%;aspect-ratio:4/3;border-radius:24px}
+.check{list-style:none;margin:1rem 0}
+.check li{padding-right:1.8rem;position:relative;margin-bottom:.4rem}
+.check li::before{content:"✓";position:absolute;right:0;color:var(--pri-d);font-weight:800}
+.alt{background:#fff}
+.alt .card{background:var(--bg)}
+.pt{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.pt button{min-height:44px;padding:0 1.2rem;border-radius:99px;font-weight:700;border:2px solid var(--sec);color:var(--sec);transition:all .3s}
+.pt button[aria-pressed=true]{background:var(--sec);color:#fff}
+.card.h{display:none}
+
+/* teachers */
+.av{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--pri));display:grid;place-items:center;font-weight:800;font-size:1.6rem;color:#fff;margin-bottom:.8rem}
+
+/* steps */
+.steps{list-style:none;counter-reset:s;display:grid;gap:1rem;position:relative}
+.steps li{counter-increment:s;background:#fff;border-radius:20px;padding:1.2rem 1.2rem 1.2rem 1.2rem;padding-right:4.2rem;position:relative}
+.steps li::before{content:counter(s,persian);position:absolute;right:1rem;top:1.1rem;width:2.3rem;height:2.3rem;border-radius:50%;background:var(--pri-d);color:#fff;font-weight:800;display:grid;place-items:center}
+.steps b{display:block}.steps span{color:var(--mu);font-size:.92rem}
+.tb{overflow-x:auto;margin-top:2rem;border-radius:16px;background:#fff}
+table{width:100%;border-collapse:collapse;min-width:420px;text-align:center}
+th,td{padding:.9rem;border-bottom:1px solid #f0d9e8}
+th{background:var(--sec);color:#fff}
+
+/* testimonials */
+.tw{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tw::-webkit-scrollbar{display:none}
+.t{flex:0 0 86%;scroll-snap-align:center;background:rgba(255,255,255,.7);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:1.5rem;box-shadow:0 6px 24px rgba(123,45,142,.1)}
+.st{color:var(--acc);letter-spacing:.15em;margin-bottom:.5rem;font-size:1.1rem}
+.t cite{display:block;margin-top:.8rem;font-style:normal;font-weight:700;color:var(--sec)}
+.t cite small{display:block;color:var(--mu);font-weight:400}
+.dots{display:flex;gap:.3rem;justify-content:center;margin-top:1rem}
+.dots button{width:44px;height:44px;display:grid;place-items:center}
+.dots i{width:10px;height:10px;border-radius:50%;background:#d9b4e6;transition:all .3s}
+.dots button[aria-current=true] i{background:var(--pri-d);width:26px;border-radius:6px}
+
+/* contact */
+form{display:grid;gap:.9rem}
+label{font-weight:700;font-size:.95rem;display:block;margin-bottom:.2rem}
+input,select,textarea{width:100%;min-height:52px;border:2px solid #e3c6d9;border-radius:14px;padding:.7rem 1rem;font:inherit;background:#fff;color:var(--tx);transition:border-color .3s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--pri-d)}
+input.bad{border-color:#c0172b}
+.err{color:#b3122a;font-size:.85rem;min-height:1.2rem}
+.cinfo{display:grid;gap:.8rem;align-content:start}
+.cinfo a{color:var(--pri-d);font-weight:700}
+.soc{display:flex;gap:.6rem}
+.soc a{width:46px;height:46px;border-radius:50%;background:#fff;border:1px solid #e3c6d9;display:grid;place-items:center;transition:transform .3s,background .3s,color .3s}
+.soc a:hover{transform:translateY(-6px);background:var(--pri-d);color:#fff}
+.soc svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7}
+.ok{display:none;background:#e8f7ee;color:#0b5a2b;padding:1rem;border-radius:14px;font-weight:700;animation:up .5s forwards}
+
+footer{background:var(--tx);color:#e9dcf0;padding:3rem 0 1.5rem}
+.fc{display:grid;gap:0;margin:1.5rem 0}
+.fc details{border-bottom:1px solid rgba(255,255,255,.15)}
+.fc summary{min-height:52px;display:flex;align-items:center;cursor:pointer;font-weight:700;list-style:none}
+.fc summary::after{content:"+";margin-right:auto;font-size:1.4rem;color:var(--acc)}
+.fc details[open] summary::after{content:"−"}
+.fc a{display:block;min-height:44px;line-height:44px;opacity:.85}
+.fc a:hover{opacity:1;color:var(--acc)}
+.cp{font-size:.85rem;opacity:.8;text-align:center;margin-top:1.5rem}
+
+/* bottom bar & floats */
+.bb{position:fixed;bottom:0;inset-inline:0;z-index:65;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(255,255,255,.8);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-top:1px solid #efd3e4}
+.bb .btn{min-height:48px}
+.wa{position:fixed;left:1rem;bottom:calc(var(--bot) + 1rem + env(safe-area-inset-bottom));z-index:66;width:52px;height:52px;border-radius:50%;background:#1fa855;color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.wa svg{width:26px;height:26px;fill:currentColor}
+.top{position:fixed;right:1rem;bottom:calc(var(--bot) + 1rem + env(safe-area-inset-bottom));z-index:66;width:48px;height:48px;border-radius:50%;background:var(--sec);color:#fff;display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s}
+.top.on{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (min-width:768px){
+  .sg{grid-template-columns:repeat(4,1fr)}
+  .two{grid-template-columns:1fr 1fr;align-items:center;gap:4rem}
+  .t{flex-basis:46%}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .contact{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+}
+@media (min-width:1024px){
+  :root{--bot:0px}
+  .bb,.bg{display:none}
+  .links{display:flex}
+  .nav .btn{display:inline-flex}
+  .nav .btn{margin-inline-start:1rem}
+  .t{flex-basis:31%}
+  .fc{grid-template-columns:repeat(3,1fr);gap:2rem}
+  .fc details{border:0}.fc summary{pointer-events:none}.fc summary::after{content:none}
+  .wa,.top{bottom:1.5rem}
+  .logo{margin-inline-end:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv,.hero .fade{opacity:1;transform:none}
+}
+@media print{header,.bb,.wa,.top,.dr{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">رفتن به محتوا</a>
+<div id="prog"></div>
+
+<header id="hd">
+  <div class="wrap nav">
+    <button class="bg" id="bg" aria-label="باز کردن منو" aria-expanded="false" aria-controls="dr"><span></span><span></span><span></span></button>
+    <a class="logo" href="#top" aria-label="نواندیشان">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#F5A623"/><path d="M10 28V12l10 11V12M25 12v16" stroke="#7B2D8E" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      نواندیشان
+    </a>
+    <nav class="links" aria-label="منوی اصلی"><a href="#about">درباره ما</a><a href="#programs">مقاطع</a><a href="#faculty">کادر</a><a href="#facilities">امکانات</a><a href="#admission">ثبت‌نام</a><a href="#contact">تماس</a></nav>
+    <a class="btn p" href="#contact">ثبت‌نام</a>
+  </div>
+</header>
+<div class="dr" id="dr" role="dialog" aria-modal="true" aria-label="منو">
+  <a class="l" href="#about">درباره ما</a><a class="l" href="#programs">مقاطع تحصیلی</a><a class="l" href="#faculty">کادر آموزشی</a><a class="l" href="#facilities">امکانات</a><a class="l" href="#activities">فوق‌برنامه</a><a class="l" href="#admission">ثبت‌نام و شهریه</a><a class="l" href="#contact">تماس</a>
+  <div class="so"><a href="https://instagram.com/dabestan.noandishan" class="btn">اینستاگرام</a><a href="tel:09363659372" class="btn p">تماس</a></div>
+</div>
+
+<main id="main">
+<section class="hero" id="top" style="padding-top:110px">
+  <div class="bgi" id="pbg"></div>
+  <span class="shape" style="width:120px;height:120px;top:18%;left:8%"></span>
+  <span class="shape" style="width:60px;height:60px;bottom:22%;right:12%;animation-delay:-2s"></span>
+  <div class="wrap">
+    <span class="tag fade">مدرسه دخترانه غیرانتفاعی | قائمشهر</span>
+    <h1 class="fade" style="animation-delay:.1s">آینده را ما از امروز می‌سازیم</h1>
+    <p class="fade" style="animation-delay:.2s">پیش‌دبستانی و ابتدایی در محیطی امن و پویا؛ با کلاس‌های ۱۵ تا ۲۰ نفره تا به هر دانش‌آموز توجه کافی برسد.</p>
+    <div class="hb fade" style="animation-delay:.3s"><a class="btn p" href="#admission">ثبت‌نام سال جدید</a><a class="btn w" href="#facilities">دیدن امکانات</a></div>
+    <div class="badges fade" style="animation-delay:.4s"><div>مجوز <b>آموزش و پرورش</b></div><div>رتبه <b>اول شهر</b></div></div>
+  </div>
+</section>
+
+<div class="stats"><div class="wrap sg">
+  <div><b data-n="6">0</b><span>سال فعالیت</span></div>
+  <div><b data-n="220">0</b><span>دانش‌آموز</span></div>
+  <div><b data-n="13">0</b><span>معلم و دبیر</span></div>
+  <div><b data-n="20">0</b><span>سقف دانش‌آموز هر کلاس</span></div>
+</div></div>
+
+<section id="about"><div class="wrap two">
+  <img class="rv" loading="lazy" src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=900&q=75" alt="دانش‌آموزان در کلاس">
+  <div class="rv">
+    <h2>مدرسه‌ای که استعداد را می‌بیند</h2>
+    <p class="lead" style="margin-bottom:0">با تکیه بر کادر مجرب و محیطی امن و پویا، بستری فراهم کرده‌ایم تا هر دانش‌آموز استعدادهای خود را کشف و پرورش دهد. در کنار آموزش علمی باکیفیت، به مهارت‌های زندگی، خلاقیت و رشد اخلاقی هم اهمیت می‌دهیم.</p>
+    <ul class="check"><li>کلاس‌های کم‌جمعیت و توجه فردی به هر کودک</li><li>همکاری نزدیک با خانواده‌ها</li><li>روان‌شناس مدرسه در کنار دانش‌آموزان</li><li>مجوز رسمی وزارت آموزش و پرورش</li></ul>
+    <a class="btn" href="#contact">مشاوره رایگان</a>
+  </div>
+</div></section>
+
+<section id="programs" class="alt"><div class="wrap">
+  <h2>مقاطع تحصیلی</h2><p class="lead">مدرسه دخترانه است و زبان تدریس فارسی است.</p>
+  <div class="g">
+    <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg></div><h3>پیش‌دبستانی</h3><p>آشنایی با یادگیری از راه بازی، نقاشی و فعالیت‌های گروهی.</p><p style="margin-top:.5rem"><b>شهریه:</b> ۲۵ میلیون تومان</p></article>
+    <article class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h7v14H4zM13 5h7v14h-7z"/></svg></div><h3>ابتدایی</h3><p>آموزش علمی، زبان انگلیسی، هنر و ورزش.</p><p style="margin-top:.5rem"><b>شهریه:</b> ۵۵ تا ۶۰ میلیون تومان</p></article>
+  </div>
+</div></section>
+
+<section id="faculty"><div class="wrap">
+  <h2>کادر آموزشی</h2><p class="lead">۱۳ معلم و دبیر در کنار دانش‌آموزان‌اند.</p>
+  <div class="g">
+    <article class="card rv"><div class="av" aria-hidden="true">ف</div><h3>فاطمه شکری</h3><p>معلم کلاس چهارم</p><p>کارشناسی ارشد</p></article>
+    <article class="card rv"><div class="av" aria-hidden="true">م</div><h3>مژگان امینی</h3><p>معلم زبان انگلیسی</p><p>کارشناسی ارشد</p></article>
+    <article class="card rv"><div class="av" aria-hidden="true">ن</div><h3>نسترن دفتری</h3><p>روان‌شناس مدرسه</p></article>
+  </div>
+</div></section>
+
+<section id="facilities" class="alt"><div class="wrap">
+  <h2>امکانات مدرسه</h2><p class="lead">محیط آموزشی مجهز و امن برای یادگیری راحت‌تر.</p>
+  <div class="g">
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg></div><h3>کتابخانه</h3><p>حدود ۳۰۰ کتاب فیزیکی</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg></div><h3>آزمایشگاه علوم تجربی</h3><p>آشنایی عملی با علوم</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>کلاس هوشمند</h3><p>تخته دیجیتال</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V9l7-5 7 5v11M9 20v-6h6v6"/></svg></div><h3>سالن چندمنظوره</h3><p>برای جشن‌ها و برنامه‌های فرهنگی</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg></div><h3>اتاق بهداشت</h3><p>مراقبت پزشکی در مدرسه</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg></div><h3>دوربین مداربسته</h3><p>حفاظت و نظارت</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 11h14l-1 9H6zM9 11V7a3 3 0 0 1 6 0v4"/></svg></div><h3>بوفه</h3><p>خوراکی سالم در زنگ تفریح</p></div>
+  </div>
+</div></section>
+
+<section id="activities"><div class="wrap">
+  <h2>فوق‌برنامه</h2><p class="lead">فرصت‌هایی برای هنر، ورزش و زبان.</p>
+  <div class="pt" role="group" aria-label="دسته فعالیت">
+    <button aria-pressed="true" data-c="all">همه</button><button aria-pressed="false" data-c="art">هنر</button><button aria-pressed="false" data-c="sport">ورزش</button><button aria-pressed="false" data-c="cul">فرهنگی</button>
+  </div>
+  <div class="g" id="act">
+    <div class="card rv" data-c="art"><h3>نقاشی و خطاطی</h3><p>پرورش خلاقیت و زیبایی‌شناسی.</p></div>
+    <div class="card rv" data-c="sport"><h3>فوتبال، والیبال و بسکتبال</h3><p>تیم‌سازی و تحرک.</p></div>
+    <div class="card rv" data-c="cul"><h3>کلاس زبان انگلیسی</h3><p>همراه با معلم ارشد زبان.</p></div>
+    <div class="card rv" data-c="cul"><h3>اردوهای آموزشی و علمی</h3><p>یادگیری بیرون از کلاس.</p></div>
+    <div class="card rv" data-c="cul"><h3>جشن‌ها</h3><p>جشن آب، قرآن، میلیارد، مادر، پدر، تولد و مازندران.</p></div>
+  </div>
+</div></section>
+
+<section id="admission" class="alt"><div class="wrap">
+  <h2>ثبت‌نام و شهریه</h2><p class="lead">پذیرش سال جدید از اواخر خرداد شروع می‌شود. پرداخت اقساطی ممکن است.</p>
+  <ol class="steps">
+    <li class="rv"><b>تماس و مشاوره</b><span>با شماره مدرسه یا واتساپ تماس بگیرید.</span></li>
+    <li class="rv"><b>تکمیل فرم</b><span>برگه ثبت‌نام را پر کنید.</span></li>
+    <li class="rv"><b>تحویل مدارک</b><span>فرم و ۵ قطعه عکس.</span></li>
+    <li class="rv"><b>پرداخت شهریه</b><span>نقدی یا اقساطی.</span></li>
+    <li class="rv"><b>شروع تحصیل</b><span>خوش آمدید به مدرسه.</span></li>
+  </ol>
+  <div class="tb"><table><thead><tr><th>مقطع</th><th>شهریه سالانه</th></tr></thead><tbody><tr><td>پیش‌دبستانی</td><td>۲۵ میلیون تومان</td></tr><tr><td>ابتدایی</td><td>۵۵ تا ۶۰ میلیون تومان</td></tr></tbody></table></div>
+  <p style="margin-top:1.5rem"><a class="btn p" href="#contact">شروع ثبت‌نام</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>افتخارات</h2>
+  <div class="g">
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0zM6 5H3v2a3 3 0 0 0 3 3M18 5h3v2a3 3 0 0 1-3 3M12 13v4M8 21h8"/></svg></div><h3>رتبه اول شهر</h3><p>در میان مدارس قائمشهر</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.500 14L7 21l5-3 5 3-1.500-7"/></svg></div><h3>بهترین مدرسه شهر و استان</h3><p>با لوح تقدیر</p></div>
+    <div class="card rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><h3>لوح‌های تقدیر</h3><p>از آموزش و پرورش</p></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>نظر خانواده‌ها و دانش‌آموزان</h2>
+  <div class="tw" id="tw" tabindex="0" aria-label="نظرات">
+    <figure class="t"><div class="st" aria-label="۵ ستاره">★★★★★</div><blockquote>واقعاً از مدرسه و کارکنانش راضی هستم.</blockquote><cite>سینا وهابی<small>ولی</small></cite></figure>
+    <figure class="t"><div class="st">★★★★★</div><blockquote>از همه لحاظ مدرسه عالی است و دبیرهای خوبی دارد.</blockquote><cite>سلینا وهابی<small>دانش‌آموز</small></cite></figure>
+    <figure class="t"><div class="st">★★★★★</div><blockquote>مدرسه از امکانات عالی و مجهزی برای دانش‌آموزان برخوردار است.</blockquote><cite>زهره قهاری<small>ولی</small></cite></figure>
+    <figure class="t"><div class="st">★★★★★</div><blockquote>از مدرسه کاملاً راضی هستم.</blockquote><cite>الینا رحمانی<small>دانش‌آموز</small></cite></figure>
+    <figure class="t"><div class="st">★★★★★</div><blockquote>از معلم‌ها کاملاً راضی هستم و خوب درس می‌دهند.</blockquote><cite>یاسمین مهدوی<small>دانش‌آموز</small></cite></figure>
+  </div>
+  <div class="dots" id="dots"></div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div class="cinfo rv">
+    <h2>با ما در تماس باشید</h2>
+    <p><b>تلفن و واتساپ:</b> <a dir="ltr" href="tel:09363659372">0936 365 9372</a></p>
+    <p><b>آدرس ۱:</b> قائمشهر، کمربندی، پشت تالار استار</p>
+    <p><b>آدرس ۲:</b> قائمشهر، کوچکسرا، خیابان کهنسال</p>
+    <p><b>اینستاگرام:</b> <a dir="ltr" href="https://instagram.com/dabestan.noandishan">dabestan.noandishan</a></p>
+    <div class="soc"><a href="https://instagram.com/dabestan.noandishan" aria-label="اینستاگرام"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r=".6"/></svg></a><a href="tel:09363659372" aria-label="تماس"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a></div>
+    <p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%D9%82%D8%A7%D8%A6%D9%85%D8%B4%D9%87%D8%B1+%DA%A9%D9%85%D8%B1%D8%A8%D9%86%D8%AF%DB%8C+%D8%AA%D8%A7%D9%84%D8%A7%D8%B1+%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1" target="_blank" rel="noopener">مسیریابی با نقشه</a></p>
+  </div>
+  <form id="cf" class="rv" novalidate>
+    <div class="row">
+      <div><label for="pn">نام ولی</label><input id="pn" name="pn" autocomplete="name" required><div class="err"></div></div>
+      <div><label for="sn">نام دانش‌آموز</label><input id="sn" name="sn" required><div class="err"></div></div>
+    </div>
+    <div class="row">
+      <div><label for="gr">مقطع</label><select id="gr"><option>پیش‌دبستانی</option><option>ابتدایی</option></select></div>
+      <div><label for="ph">شماره تماس</label><input id="ph" name="ph" type="tel" inputmode="tel" autocomplete="tel" required><div class="err"></div></div>
+    </div>
+    <div><label for="ms">پیام (اختیاری)</label><textarea id="ms" rows="3"></textarea></div>
+    <button class="btn p" type="submit" style="width:100%">ارسال درخواست ثبت‌نام</button>
+    <p style="font-size:.85rem;color:var(--mu)">اطلاعات شما فقط برای تماس مدرسه استفاده می‌شود.</p>
+    <div class="ok" id="ok" role="status">درخواست آماده شد؛ در واتساپ ارسالش کنید.</div>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo" href="#top" style="color:#fff">نواندیشان</a>
+  <p style="opacity:.85">آینده را ما از امروز می‌سازیم.</p>
+  <div class="fc">
+    <details open><summary>مدرسه</summary><a href="#about">درباره ما</a><a href="#programs">مقاطع</a><a href="#faculty">کادر</a></details>
+    <details><summary>خدمات</summary><a href="#facilities">امکانات</a><a href="#activities">فوق‌برنامه</a><a href="#admission">ثبت‌نام</a></details>
+    <details><summary>ارتباط</summary><a href="tel:09363659372" dir="ltr" style="text-align:right">0936 365 9372</a><a href="https://instagram.com/dabestan.noandishan">اینستاگرام</a></details>
+  </div>
+  <p class="cp">© ۱۴۰۵ مدرسه غیرانتفاعی نواندیشان — قائمشهر</p>
+</div></footer>
+
+<div class="bb"><a class="btn p" href="#contact">ثبت‌نام</a><a class="btn" href="tel:09363659372">تماس</a></div>
+<a class="wa" href="https://wa.me/989363659372" aria-label="واتساپ"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm5.200 14c-.2.600-1.200 1.200-1.700 1.200-.500.100-1 .2-3.300-.7-2.800-1.200-4.600-4-4.700-4.200-.100-.2-1.100-1.500-1.100-2.800s.7-2 1-2.300c.2-.3.600-.3.800-.3h.600c.200 0 .400 0 .600.500l.8 2c.100.200.100.400 0 .600l-.4.600c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.200 1.400 2.500 1.500.300.100.500.100.600-.100l.800-1c.200-.3.400-.2.700-.1l1.900.9c.300.100.500.200.500.400 0 .200 0 .800-.2 1.300z"/></svg></a>
+<button class="top" id="tp" aria-label="بازگشت به بالا"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200"><path d="M6 15l6-6 6 6"/></svg></button>
+
+<script defer>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* menu + focus trap + swipe to close */
+const bg=$('#bg'),dr=$('#dr'),hd=$('#hd');
+function menu(o){bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'بستن منو':'باز کردن منو');dr.classList.toggle('open',o);hd.classList.toggle('o',o);document.body.style.overflow=o?'hidden':'';if(o)$('a',dr).focus()}
+bg.onclick=()=>menu(bg.getAttribute('aria-expanded')!=='true');
+$$('a',dr).forEach(a=>a.addEventListener('click',()=>menu(false)));
+let sx=0;dr.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+dr.addEventListener('touchend',e=>{if(e.changedTouches[0].clientX-sx>70)menu(false)});
+addEventListener('keydown',e=>{if(!dr.classList.contains('open'))return;
+ if(e.key==='Escape'){menu(false);bg.focus()}
+ if(e.key==='Tab'){const f=[bg,...$$('a',dr)],i=f.indexOf(document.activeElement);
+  if(e.shiftKey&&i<=0){e.preventDefault();f.at(-1).focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}});
+
+/* scroll: nav, progress, parallax, back to top */
+const pg=$('#prog'),pb=$('#pbg'),tp=$('#tp');let tk=false;
+addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{
+ const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ hd.classList.toggle('s',y>50);pg.style.width=(y/h*100)+'%';tp.classList.toggle('on',y>300);
+ if(!RM&&y<innerHeight)pb.style.transform=`translateY(${y*.5}px)`;tk=false})},{passive:true});
+tp.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+/* reveal + counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach((r,i)=>{r.style.transitionDelay=(i%3)*90+'ms';io.observe(r)});
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);
+ const n=+e.target.dataset.n,t0=performance.now();(function f(t){const p=Math.min((t-t0)/1500,1);e.target.textContent=fa(Math.round(n*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(f)})(t0)}));
+$$('[data-n]').forEach(c=>co.observe(c));
+
+/* ripple */
+$$('.btn').forEach(b=>b.addEventListener('pointerdown',e=>{const r=b.getBoundingClientRect(),s=document.createElement('span'),d=Math.max(r.width,r.height);
+ s.className='rp';s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;b.appendChild(s);setTimeout(()=>s.remove(),600)}));
+
+/* activity filter */
+$$('.pt button').forEach(b=>b.onclick=()=>{$$('.pt button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ $$('#act .card').forEach(c=>c.classList.toggle('h',b.dataset.c!=='all'&&c.dataset.c!==b.dataset.c))});
+
+/* testimonials: dots + autoplay + swipe (native scroll-snap) */
+const tw=$('#tw'),ts=$$('.t',tw),dt=$('#dots');
+ts.forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','نظر '+fa(i+1));b.innerHTML='<i></i>';b.onclick=()=>go(i);dt.appendChild(b)});
+const go=i=>{const t=ts[i];tw.scrollTo({left:t.offsetLeft-(tw.clientWidth-t.clientWidth)/2-tw.offsetLeft,behavior:'smooth'})};
+function cur(){let m=0,d=1e9;ts.forEach((t,i)=>{const x=Math.abs(t.getBoundingClientRect().left+t.clientWidth/2-(tw.getBoundingClientRect().left+tw.clientWidth/2));if(x<d){d=x;m=i}});return m}
+function upd(){const c=cur();$$('button',dt).forEach((b,i)=>b.setAttribute('aria-current',i===c))}
+tw.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});upd();
+let pause=false;['mouseenter','touchstart','focusin'].forEach(e=>tw.addEventListener(e,()=>pause=true,{passive:true}));
+['mouseleave','focusout'].forEach(e=>tw.addEventListener(e,()=>pause=false));
+if(!RM)setInterval(()=>{if(!pause)go((cur()+1)%ts.length)},5000);
+
+/* form */
+$('#cf').onsubmit=e=>{e.preventDefault();let ok=true;
+ $$('[required]',e.target).forEach(i=>{const bad=!i.value.trim()||(i.type==='tel'&&!/^0?9\d{9}$/.test(i.value.replace(/[\s-]/g,'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d))));
+  i.classList.toggle('bad',bad);i.nextElementSibling.textContent=bad?(i.type==='tel'?'شماره موبایل را درست وارد کنید.':'این فیلد را پر کنید.'):'';if(bad)ok=false});
+ if(!ok)return;
+ const f=e.target;$('#ok').style.display='block';
+ open('https://wa.me/989363659372?text='+encodeURIComponent(`سلام، ثبت‌نام می‌خواهم.\nنام ولی: ${f.pn.value}\nنام دانش‌آموز: ${f.sn.value}\nمقطع: ${f.gr.value}\nتلفن: ${f.ph.value}\n${f.ms.value}`),'_blank')};
+</script>
+</body>
+</html>
